@@ -1,0 +1,117 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SIMS - Grades</title>
+    <link rel="stylesheet" href="../css/main.css">
+    <link rel="stylesheet" href="../css/grades.css">
+</head>
+<body>
+
+<div id="app">
+
+    <aside class="sidebar">
+        <h2 class="logo">SIMS</h2>
+        <nav>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="students.html">Student Records</a>
+            <a href="departments.html">Departments</a>
+            <a href="teachers.html">Teachers</a>
+            <a href="grades.html">Grades</a>
+            <a href="profile.html">My Profile</a>
+            <a href="change-password.html">Change Password</a>
+            <a href="login.html">Logout</a>
+        </nav>
+    </aside>
+
+    <main class="main-content">
+
+        <h1>Grade Management</h1>
+
+        <section id="stuFlow">
+            <h2>Student Grade Information</h2>
+            <div id="stuSteps"></div>
+            <div id="stuBody"></div>
+        </section>
+
+        <section id="gradeFormCard">
+
+            <h2 id="gradeFormTitle">Add Student Grade</h2>
+
+            <form id="gradeForm">
+
+                <label>Student</label>
+                <select id="gStudent" required>
+                    <option value="">Select Student</option>
+                </select>
+
+                <label>Course</label>
+                <input type="text" id="gCourse" required>
+
+                <label>Academic Year</label>
+                <input type="text" id="gYear" required>
+
+                <label>Semester</label>
+                <select id="gSem" required>
+                    <option value="">Select Semester</option>
+                    <option>1st Semester</option>
+                    <option>2nd Semester</option>
+                </select>
+
+                <label>Quiz /10</label>
+                <input type="number" id="g_quiz" min="0" max="10">
+
+                <label>Assignment /10</label>
+                <input type="number" id="g_assignment" min="0" max="10">
+
+                <label>Mid Exam /20</label>
+                <input type="number" id="g_mid" min="0" max="20">
+
+                <label>Project /10</label>
+                <input type="number" id="g_project" min="0" max="10">
+
+                <label>Final Exam /50</label>
+                <input type="number" id="g_final" min="0" max="50">
+
+                <label>Total /100</label>
+                <input type="number" id="g_total" readonly>
+
+                <button type="submit" id="gSave">Save Grade</button>
+                <button type="button" id="gCancel">Cancel</button>
+
+                <p id="gMsg"></p>
+
+            </form>
+        </section>
+
+        <section id="gradeListCard">
+
+            <h2 id="gradeListTitle">Student Grade List</h2>
+
+            <input type="search" id="gSearch"
+                   placeholder="Search grades...">
+
+            <table>
+                <thead id="gHead">
+                    <tr>
+                        <th>Student</th>
+                        <th>Course</th>
+                        <th>Year</th>
+                        <th>Semester</th>
+                        <th>Total</th>
+                        <th>Grade</th>
+                    </tr>
+                </thead>
+                <tbody id="gRows"></tbody>
+            </table>
+
+        </section>
+
+    </main>
+</div>
+
+<script src="../js/grades.js" defer></script>
+</body>
+</html>

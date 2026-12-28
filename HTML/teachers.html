@@ -1,0 +1,84 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SIMS - Teachers</title>
+    <link rel="stylesheet" href="../css/main.css">
+    <link rel="stylesheet" href="../css/teachers.css">
+</head>
+<body>
+
+<div id="app">
+
+    <aside class="sidebar">
+        <h2 class="logo">SIMS</h2>
+        <nav>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="students.html">Student Records</a>
+            <a href="departments.html">Departments</a>
+            <a href="teachers.html">Teachers</a>
+            <a href="grades.html">Grades</a>
+            <a href="profile.html">My Profile</a>
+            <a href="change-password.html">Change Password</a>
+            <a href="login.html">Logout</a>
+        </nav>
+    </aside>
+
+    <main class="main-content">
+
+        <h1>Teacher Management</h1>
+
+        <input type="search" id="teSearch"
+               placeholder="Search teachers...">
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Full Name</th>
+                    <th>Email</th>
+                    <th>Phone</th>
+                    <th>Gender</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+            <tbody id="teRows"></tbody>
+        </table>
+
+        <section id="teEditCard">
+            <h2 id="teEditTitle">Edit Teacher</h2>
+
+            <form id="teEditForm">
+
+                <label>Full Name</label>
+                <input type="text" id="teName" required>
+
+                <label>Email</label>
+                <input type="email" id="teEmail" required>
+
+                <label>Phone</label>
+                <input type="tel" id="tePhone">
+
+                <label>Gender</label>
+                <select id="teGender">
+                    <option>Male</option>
+                    <option>Female</option>
+                </select>
+
+                <label>Password</label>
+                <input type="password" id="tePass">
+
+                <button type="submit">Save Changes</button>
+                <button type="button" id="teCancel">Cancel</button>
+
+                <p id="teMsg"></p>
+            </form>
+        </section>
+
+    </main>
+</div>
+
+<script src="../js/teachers.js" defer></script>
+</body>
+</html>

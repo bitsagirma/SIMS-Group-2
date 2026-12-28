@@ -1,0 +1,97 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SIMS - Login</title>
+
+    <!-- Login CSS -->
+    <link rel="stylesheet" href="../css/main.css">
+    <link rel="stylesheet" href="../css/login.css">
+</head>
+
+<body>
+
+    <!-- LOGIN SECTION -->
+    <div id="login" class="login">
+
+        <form id="loginForm" class="loginbox">
+
+         <div class="university-logo">
+    <img
+        src="../assets/images/AU-logo.png"
+        alt="Ambo University Logo"
+    >
+
+    <h2>AMBO UNIVERSITY</h2>
+
+    <h3>Student Information Management System</h3>
+</div>  
+
+            <h1>
+                Student Information
+                <br>
+                Management System
+            </h1>
+
+            <p>Sign in to continue</p>
+
+            <!-- Username -->
+            <label>
+                Username
+                <input
+                    id="username"
+                    type="text"
+                    name="username"
+                    placeholder="Enter your username"
+                    required
+                >
+            </label>
+
+            <!-- Password -->
+            <label>
+                Password
+                <input
+                    id="password"
+                    type="password"
+                    name="password"
+                    placeholder="Enter your password"
+                    required
+                >
+            </label>
+
+            <!-- Login Button -->
+            <button type="submit">
+                Login
+            </button>
+
+            <!-- Forgot Password -->
+            <a href="#" id="forgotLink">
+                Forgot password?
+            </a>
+
+            <!-- Student Registration -->
+            <a href="signup.html" id="signupLink">
+                New student? Register here
+            </a>
+
+            <!-- Teacher Registration -->
+            <a href="signup.html" id="teacherLink">
+                New teacher? Register here
+            </a>
+
+            <!-- Login Message -->
+            <p id="loginMsg"></p>
+
+        </form>
+
+    </div>
+
+    <!-- JavaScript -->
+    <script src="../js/auth.js" defer></script>
+
+</body>
+</html>

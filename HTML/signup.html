@@ -1,0 +1,168 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SIMS - Registration</title>
+
+    <link rel="stylesheet" href="../css/main.css">
+    <link rel="stylesheet" href="../css/signup.css">
+</head>
+
+<body>
+
+    <main class="signup-container">
+
+        <div class="logo">SIMS</div>
+
+        <h1>Student Information Management System</h1>
+        <p>Create your account</p>
+
+        <!-- TEACHER REGISTRATION -->
+        <section id="tsignup" class="signup-box">
+
+            <h2>Teacher Registration</h2>
+
+            <form id="tsignupForm">
+
+                <label for="tcName">Full Name</label>
+                <input type="text" id="tcName" required>
+
+                <label for="tcEmail">Email</label>
+                <input type="email" id="tcEmail" required>
+
+                <label for="tcPhone">Phone Number</label>
+                <input type="tel" id="tcPhone" required>
+
+                <label for="tcGender">Gender</label>
+                <select id="tcGender" required>
+                    <option value="">Select Gender</option>
+                    <option value="Male">Male</option>
+                    <option value="Female">Female</option>
+                </select>
+
+                <label for="tcUser">Username</label>
+                <input type="text" id="tcUser" required>
+
+                <label for="tcPass">Password</label>
+                <input type="password" id="tcPass" required>
+
+                <button type="submit">Register Teacher</button>
+
+                <p id="tcMsg"></p>
+
+            </form>
+
+        </section>
+
+
+        <!-- STUDENT REGISTRATION -->
+        <section id="signup" class="signup-box">
+
+            <h2>Student Registration</h2>
+
+            <form id="signupForm">
+
+                <label for="suSid">Student ID</label>
+                <input type="text" id="suSid"
+                       placeholder="UGR/78290/17" required>
+
+                <label for="suName">Full Name</label>
+                <input type="text" id="suName" required>
+
+                <label for="suEmail">Email</label>
+                <input type="email" id="suEmail" required>
+
+                <label for="suPhone">Phone Number</label>
+                <input type="tel" id="suPhone" required>
+
+                <label for="suGender">Gender</label>
+                <select id="suGender" required>
+                    <option value="">Select Gender</option>
+                    <option value="Male">Male</option>
+                    <option value="Female">Female</option>
+                </select>
+
+                <label for="suDept">Department</label>
+                <input type="text" id="suDept"
+                       placeholder="Enter your department" required>
+
+                <label for="suSection">Section</label>
+                <input type="text" id="suSection"
+                       placeholder="A, B, C..." required>
+
+                <label for="suProgram">Program</label>
+                <select id="suProgram" required>
+                    <option value="">Select Program</option>
+                    <option value="Regular">Regular</option>
+                    <option value="Night">Night</option>
+                    <option value="Weekend">Weekend</option>
+                </select>
+
+                <label for="suYear">Year</label>
+                <select id="suYear" required>
+                    <option value="">Select Year</option>
+                    <option value="1st Year">1st Year</option>
+                    <option value="2nd Year">2nd Year</option>
+                    <option value="3rd Year">3rd Year</option>
+                    <option value="4th Year">4th Year</option>
+                    <option value="5th Year">5th Year</option>
+                </select>
+
+                <label for="suSemester">Semester</label>
+                <select id="suSemester" required>
+                    <option value="">Select Semester</option>
+                    <option value="1st Semester">1st Semester</option>
+                    <option value="2nd Semester">2nd Semester</option>
+                </select>
+
+                <label for="suCafeStatus">Café Status</label>
+                <select id="suCafeStatus" required>
+                    <option value="">Select Café Status</option>
+                    <option value="Cafe">Café</option>
+                    <option value="Non-Cafe">Non-Café</option>
+                </select>
+
+                <div class="suBankBox hide">
+
+                    <label for="suBankName">Bank Name</label>
+                    <input type="text" id="suBankName"
+                           placeholder="Enter bank name">
+
+                    <label for="suBankAccount">Bank Account</label>
+                    <input type="text" id="suBankAccount"
+                           placeholder="Enter bank account">
+
+                </div>
+
+                <label for="suUser">Username</label>
+                <input type="text" id="suUser" required>
+
+                <label for="suPass">Password</label>
+                <input type="password" id="suPass" required>
+
+                <label for="suPhoto">Profile Photo</label>
+                <input type="file" id="suPhoto"
+                       accept="image/png, image/jpeg">
+
+                <button type="submit">Register Student</button>
+
+                <p id="suMsg"></p>
+
+            </form>
+
+        </section>
+
+        <p>
+            Already have an account?
+            <a href="login.html">Login here</a>
+        </p>
+
+    </main>
+
+    <script src="../js/signup.js" defer></script>
+
+</body>
+</html>

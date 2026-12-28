@@ -1,0 +1,94 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SIMS - My Profile</title>
+    <link rel="stylesheet" href="../css/main.css">
+</head>
+<body>
+
+<div id="app">
+
+    <aside class="sidebar">
+        <h2 class="logo">SIMS</h2>
+        <nav>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="students.html">Student Records</a>
+            <a href="departments.html">Departments</a>
+            <a href="teachers.html">Teachers</a>
+            <a href="grades.html">Grades</a>
+            <a href="profile.html">My Profile</a>
+            <a href="change-password.html">Change Password</a>
+            <a href="login.html">Logout</a>
+        </nav>
+    </aside>
+
+    <main class="main-content">
+
+        <h1>My Profile</h1>
+
+        <section>
+            <img id="profilePhoto" src=""
+                 alt="Profile Photo" width="120">
+
+            <h2 id="profileName">User Name</h2>
+            <div id="profileInfo"></div>
+        </section>
+
+        <section id="recoveryCard">
+            <h2>Update Recovery Email</h2>
+
+            <form id="emailForm">
+                <label>Recovery Email</label>
+                <input type="email" id="recoveryEmail" required>
+
+                <button type="submit">Update Email</button>
+                <p id="emailMsg"></p>
+            </form>
+        </section>
+
+        <section id="studyCard">
+            <h2>Academic Information</h2>
+
+            <form id="studyForm">
+
+                <label>Year</label>
+                <select id="myYear">
+                    <option>1st Year</option>
+                    <option>2nd Year</option>
+                    <option>3rd Year</option>
+                    <option>4th Year</option>
+                    <option>5th Year</option>
+                </select>
+
+                <label>Semester</label>
+                <select id="mySemester">
+                    <option>1st Semester</option>
+                    <option>2nd Semester</option>
+                </select>
+
+                <label>Status</label>
+                <select id="myStatus">
+                    <option>Active</option>
+                    <option>Graduated</option>
+                    <option>Withdrawn</option>
+                </select>
+
+                <button type="submit">Update Information</button>
+                <button type="button" id="withdrawBtn">
+                    Withdraw
+                </button>
+
+                <p id="studyMsg"></p>
+
+            </form>
+        </section>
+
+    </main>
+</div>
+
+<script src="../js/profile.js" defer></script>
+</body>
+</html>
