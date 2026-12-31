@@ -1,114 +1,116 @@
-
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>SIMS - Dashboard</title>
-    <link rel="stylesheet" href="../css/main.css">
-    <link rel="stylesheet" href="../css/dashboard.css">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/app.css">
 </head>
+
 <body class="dashboard-page">
 
-<div id="app">
+    <div id="app">
 
-    <aside class="sidebar">
-        <h2 class="logo">SIMS</h2>
+        <aside class="sidebar">
+            <h2 class="logo">SIMS</h2>
 
-        <nav>
-            <a href="dashboard.html">Dashboard</a>
-            <a href="students.html">Student Records</a>
-            <a href="departments.html">Departments</a>
-            <a href="teachers.html">Teachers</a>
-            <a href="grades.html">Grades</a>
-            <a href="profile.html">My Profile</a>
-            <a href="change-password.html">Change Password</a>
-            <a href="login.html">Logout</a>
-        </nav>
-    </aside>
+            <nav>
+                <a href="dashboard.html">Dashboard</a>
+                <a href="students.html">Student Records</a>
+                <a href="departments.html">Departments</a>
+                <a href="teachers.html">Teachers</a>
+                <a href="grades.html">Grades</a>
+                <a href="profile.html">My Profile</a>
+                <a href="change-password.html">Change Password</a>
+                <a href="login.html">Logout</a>
+            </nav>
+        </aside>
 
-    <main class="main-content">
+        <main class="main-content">
 
-        <header>
-            <h1>Dashboard</h1>
-            <p>Welcome to Student Information Management System</p>
-        </header>
+            <header>
+                <h1>Dashboard</h1>
+                <p>Welcome to Student Information Management System</p>
+            </header>
 
-        <section id="teacherDash">
-            <h2>Teacher Dashboard</h2>
+            <section id="teacherDash">
+                <h2>Teacher Dashboard</h2>
 
-            <div class="stats">
+                <div class="stats">
+                    <div class="card">
+                        <h3>Grades Submitted</h3>
+                        <p id="tGrades">0</p>
+                    </div>
+
+                    <div class="card">
+                        <h3>Students Graded</h3>
+                        <p id="tStudents">0</p>
+                    </div>
+
+                    <div class="card">
+                        <h3>Average Total</h3>
+                        <p id="tAvg">0</p>
+                    </div>
+
+                    <div class="card">
+                        <h3>Pass Rate</h3>
+                        <p id="tPass">0%</p>
+                    </div>
+                </div>
+
+                <h3>Recent Grades</h3>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Student ID</th>
+                            <th>Student</th>
+                            <th>Course</th>
+                            <th>Total</th>
+                            <th>Grade</th>
+                        </tr>
+                    </thead>
+                    <tbody id="tRecent"></tbody>
+                </table>
+            </section>
+
+            <section id="myInfo">
+                <h2>My Information</h2>
+                <div id="myInfoBody"></div>
+            </section>
+
+            <section class="stats">
                 <div class="card">
-                    <h3>Grades Submitted</h3>
-                    <p id="tGrades">0</p>
+                    <h3>Total Students</h3>
+                    <p id="total">0</p>
                 </div>
 
                 <div class="card">
-                    <h3>Students Graded</h3>
-                    <p id="tStudents">0</p>
+                    <h3>Departments</h3>
+                    <p id="deptTotal">0</p>
                 </div>
 
                 <div class="card">
-                    <h3>Average Total</h3>
-                    <p id="tAvg">0</p>
+                    <h3>Male Students</h3>
+                    <p id="males">0</p>
                 </div>
 
                 <div class="card">
-                    <h3>Pass Rate</h3>
-                    <p id="tPass">0%</p>
+                    <h3>Female Students</h3>
+                    <p id="females">0</p>
                 </div>
-            </div>
+            </section>
 
-            <h3>Recent Grades</h3>
-            <table>
-                <thead>
-                    <tr>
-                        <th>Student ID</th>
-                        <th>Student</th>
-                        <th>Course</th>
-                        <th>Total</th>
-                        <th>Grade</th>
-                    </tr>
-                </thead>
-                <tbody id="tRecent"></tbody>
-            </table>
-        </section>
+            <section>
+                <h2>Recent Students</h2>
+                <div id="recent"></div>
+            </section>
 
-        <section id="myInfo">
-            <h2>My Information</h2>
-            <div id="myInfoBody"></div>
-        </section>
+        </main>
+    </div>
 
-        <section class="stats">
-            <div class="card">
-                <h3>Total Students</h3>
-                <p id="total">0</p>
-            </div>
-
-            <div class="card">
-                <h3>Departments</h3>
-                <p id="deptTotal">0</p>
-            </div>
-
-            <div class="card">
-                <h3>Male Students</h3>
-                <p id="males">0</p>
-            </div>
-
-            <div class="card">
-                <h3>Female Students</h3>
-                <p id="females">0</p>
-            </div>
-        </section>
-
-        <section>
-            <h2>Recent Students</h2>
-            <div id="recent"></div>
-        </section>
-
-    </main>
-</div>
-
-<script src="../js/dashboard.js" defer></script>
+    <script src="../js/dashboard.js" defer></script>
 </body>
+
 </html>

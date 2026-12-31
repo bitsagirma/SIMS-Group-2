@@ -1,6 +1,6 @@
-
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -66,8 +66,7 @@
             <form id="signupForm">
 
                 <label for="suSid">Student ID</label>
-                <input type="text" id="suSid"
-                       placeholder="UGR/78290/17" required>
+                <input type="text" id="suSid" placeholder="UGR/78290/17" required>
 
                 <label for="suName">Full Name</label>
                 <input type="text" id="suName" required>
@@ -86,12 +85,10 @@
                 </select>
 
                 <label for="suDept">Department</label>
-                <input type="text" id="suDept"
-                       placeholder="Enter your department" required>
+                <input type="text" id="suDept" placeholder="Enter your department" required>
 
                 <label for="suSection">Section</label>
-                <input type="text" id="suSection"
-                       placeholder="A, B, C..." required>
+                <input type="text" id="suSection" placeholder="A, B, C..." required>
 
                 <label for="suProgram">Program</label>
                 <select id="suProgram" required>
@@ -128,12 +125,10 @@
                 <div class="suBankBox hide">
 
                     <label for="suBankName">Bank Name</label>
-                    <input type="text" id="suBankName"
-                           placeholder="Enter bank name">
+                    <input type="text" id="suBankName" placeholder="Enter bank name">
 
                     <label for="suBankAccount">Bank Account</label>
-                    <input type="text" id="suBankAccount"
-                           placeholder="Enter bank account">
+                    <input type="text" id="suBankAccount" placeholder="Enter bank account">
 
                 </div>
 
@@ -144,8 +139,7 @@
                 <input type="password" id="suPass" required>
 
                 <label for="suPhoto">Profile Photo</label>
-                <input type="file" id="suPhoto"
-                       accept="image/png, image/jpeg">
+                <input type="file" id="suPhoto" accept="image/png, image/jpeg">
 
                 <button type="submit">Register Student</button>
 
@@ -163,6 +157,27 @@
     </main>
 
     <script src="../js/signup.js" defer></script>
+    <script>
+        const forms = document.querySelectorAll('form');
+        const titles = [...document.querySelectorAll('h2')]
+            .filter(h => h.textContent.includes('Registration'));
 
+        function show(n) {
+            [0, 1].forEach(i => {
+                const d = i === n ? '' : 'none';
+                forms[i].style.display = d;
+                titles[i].style.display = d;
+            });
+        }
+
+        const box = document.createElement('div');
+        box.innerHTML =
+            '<button type="button" onclick="show(1)">Student</button> ' +
+            '<button type="button" onclick="show(0)">Teacher</button>';
+        const first = titles[0].closest('form') || titles[0];
+        first.before(box);
+        show(1);
+    </script>
 </body>
+
 </html>

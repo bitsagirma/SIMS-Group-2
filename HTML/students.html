@@ -1,14 +1,15 @@
-
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>SIMS - Student Records</title>
-    <link rel="stylesheet" href="../css/main.css">
-    <link rel="stylesheet" href="../css/students.css">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/app.css">
 </head>
-<body>
+
+<body class="dashboard-page"></body>
 
 <div id="app">
 
@@ -33,8 +34,7 @@
         <section>
             <h2>Search Students</h2>
 
-            <input type="search" id="search"
-                   placeholder="Search student...">
+            <input type="search" id="search" placeholder="Search student...">
 
             <select id="filterGender">
                 <option value="">All Gender</option>
@@ -153,8 +153,7 @@
                 <input type="password" id="studentPass">
 
                 <label>Profile Photo</label>
-                <input type="file" id="photo"
-                       accept="image/png,image/jpeg">
+                <input type="file" id="photo" accept="image/png,image/jpeg">
 
                 <img id="preview" alt="Student Preview" width="100">
                 <p id="previewText"></p>
@@ -171,4 +170,5 @@
 
 <script src="../js/students.js" defer></script>
 </body>
+
 </html>
