@@ -1,0 +1,69 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #eef2ff;
+    color: #1e293b;
+}
+
+.login {
+    display: flex;
+    justify-content: center;
+    padding: 30px 15px;
+}
+
+.loginbox {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 100%;
+    max-width: 400px;
+    padding: 30px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+    text-align: center;
+}
+
+.university-logo img {
+    width: 110px;
+}
+
+.loginbox h1 {
+    font-size: 20px;
+}
+
+.loginbox h2 {
+    font-size: 18px;
+    color: #1e3a8a;
+}
+
+.loginbox h3 {
+    display: none;
+}
+
+.loginbox label {
+    text-align: left;
+    font-weight: bold;
+}
+
+.loginbox input {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 11px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+}
+
+.loginbox button {
+    padding: 12px;
+    background: #4f46e5;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.loginbox a {
+    display: block;
+    color: #4f46e5;
+}
